@@ -1,0 +1,53 @@
+body{
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 115%;
+    background-color:#D3D3D3;
+    /* thêm thuộc tính width và căn giữa */
+    width:90%;
+    margin: 0 auto;
+}
+header{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #16141463;
+    padding-bottom: 10px;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    padding: 0;
+}
+nav ul li{
+    margin-right: 20px; /* tao khoanh cach giua cac uc */
+    color:blue;
+    background-color:aqua;
+    padding: 5px;
+}
+main > div {
+    display: flex;
+    flex-wrap: wrap;
+    /* Cho phép ảnh xuống dòng */
+    justify-content: center;
+    gap: 10px;
+    /* Khoảng cách giữa các ảnh */
+    padding: 20px 0;
+    /* Thêm khoảng cách trên dưới */
+}
+h1{
+    color:red;
+    font-size: larger;
+    font-style: italic;
+    margin: 10px 0; /* căn chỉnh lại lề để phù hợp với layout flex */
+}
+footer p, span{
+    background-color: #16141463;
+    font-weight: bold;
+}
+img, span{
+    background-color: yellow;
+    display: flex;
+    flex-direction: column;
+    
+}
